@@ -1,13 +1,13 @@
 
 local GameScripts = {
     -- Anime Pixel Legends
-    [127888232241302] = "https://api.elysium-on.top/files/v4/loaders/0c45de51ef0b5ad240c9e061017ef6e582.lua",
+    [127888232241302] = "https://raw.githubusercontent.com/SyntClii/scripts/refs/heads/main/apl.lua",
 
     -- Murder Mystery 2
-    [142823291] = "https://your-link/MM2.lua",
+    [142823291] = "https://raw.githubusercontent.com/SyntClii/scripts/refs/heads/main/mm2.lua",
 
     -- Adopt Me
-    [920587237] = "https://your-link/AdoptMe.lua"
+    [920587237] = "https://raw.githubusercontent.com/SyntClii/scripts/refs/heads/main/adm.lua"
 }
 
 local scriptUrl = GameScripts[game.PlaceId]
